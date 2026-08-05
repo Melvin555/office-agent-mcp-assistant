@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">Office Agent MCP Assistant UI Preview</title>
+  <desc id="desc">A preview of the web application showing meeting notes on the left and agent results on the right.</desc>
+  <defs>
+    <style>
+      .page { fill: #f4f7f8; }
+      .panel { fill: #ffffff; stroke: #d7dde2; stroke-width: 2; rx: 14; }
+      .sidebar { fill: #eff8f5; stroke: #cfe5df; stroke-width: 2; rx: 14; }
+      .input { fill: #fbfcfd; stroke: #d7dde2; stroke-width: 2; rx: 10; }
+      .button { fill: #1f7a6b; rx: 10; }
+      .ghost { fill: #dff1ed; rx: 10; }
+      .card { fill: #ffffff; stroke: #d7dde2; stroke-width: 2; rx: 10; }
+      .high { stroke: #b35c1e; stroke-width: 5; }
+      .medium { stroke: #2563a7; stroke-width: 5; }
+      .normal { stroke: #1f7a6b; stroke-width: 5; }
+      .title { font: 800 32px Arial, sans-serif; fill: #202124; }
+      .h1 { font: 800 34px Arial, sans-serif; fill: #202124; }
+      .h2 { font: 800 23px Arial, sans-serif; fill: #202124; }
+      .h3 { font: 800 18px Arial, sans-serif; fill: #202124; }
+      .body { font: 400 16px Arial, sans-serif; fill: #53606b; }
+      .small { font: 700 13px Arial, sans-serif; fill: #1f7a6b; }
+      .white { font: 800 15px Arial, sans-serif; fill: #ffffff; }
+      .muted { font: 400 14px Arial, sans-serif; fill: #6d747c; }
+      .line { stroke: #d7dde2; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect class="page" width="1280" height="760"/>
+  <text x="50" y="58" class="title">Product Showcase: Meeting Action Tracker</text>
+
+  <rect x="50" y="92" width="250" height="615" class="sidebar"/>
+  <text x="78" y="136" class="small">AI OFFICE WORKFLOW</text>
+  <text x="78" y="181" class="h1">Meeting</text>
+  <text x="78" y="221" class="h1">Action</text>
+  <text x="78" y="261" class="h1">Tracker</text>
+  <text x="78" y="307" class="body">Paste messy notes.</text>
+  <text x="78" y="331" class="body">Agents return a clean</text>
+  <text x="78" y="355" class="body">office action plan.</text>
+
+  <rect x="78" y="510" width="194" height="45" class="card"/>
+  <text x="102" y="538" class="h3">1 Intake</text>
+  <rect x="78" y="566" width="194" height="45" class="card"/>
+  <text x="102" y="594" class="h3">2 Extract</text>
+  <rect x="78" y="622" width="194" height="45" class="card"/>
+  <text x="102" y="650" class="h3">3 MCP Tools</text>
+
+  <rect x="324" y="92" width="356" height="615" class="panel"/>
+  <text x="352" y="136" class="small">INPUT</text>
+  <text x="352" y="169" class="h2">Meeting notes</text>
+  <rect x="540" y="125" width="112" height="38" class="ghost"/>
+  <text x="560" y="150" class="small">Load sample</text>
+  <rect x="352" y="195" width="300" height="420" class="input"/>
+  <text x="376" y="232" class="body">Customer onboarding sync</text>
+  <text x="376" y="270" class="body">The enterprise rollout is</text>
+  <text x="376" y="294" class="body">blocked because the import</text>
+  <text x="376" y="318" class="body">API fails for large CSV files.</text>
+  <text x="376" y="364" class="body">Ben should investigate...</text>
+  <text x="376" y="388" class="body">Sophia will tell customer...</text>
+  <text x="376" y="412" class="body">Liam should refresh dashboard...</text>
+  <text x="376" y="436" class="body">Mia will review risks...</text>
+  <rect x="352" y="637" width="300" height="45" class="button"/>
+  <text x="465" y="665" class="white">Run agents</text>
+
+  <rect x="704" y="92" width="526" height="615" class="panel"/>
+  <text x="732" y="136" class="small">OUTPUT</text>
+  <text x="732" y="169" class="h2">Agent result</text>
+  <rect x="1120" y="125" width="72" height="34" class="ghost"/>
+  <text x="1143" y="147" class="small">Done</text>
+
+  <rect x="732" y="195" width="460" height="94" class="input"/>
+  <text x="756" y="226" class="small">SUMMARY</text>
+  <text x="756" y="257" class="body">Enterprise rollout is blocked by CSV import API failures.</text>
+
+  <text x="732" y="329" class="h3">Action items</text>
+  <rect x="732" y="350" width="220" height="94" class="card high"/>
+  <text x="754" y="381" class="h3">Ben Carter</text>
+  <text x="754" y="410" class="muted">Fix import timeout</text>
+  <text x="754" y="432" class="muted">Ticket DRAFT-5191</text>
+
+  <rect x="972" y="350" width="220" height="94" class="card normal"/>
+  <text x="994" y="381" class="h3">Sophia Kim</text>
+  <text x="994" y="410" class="muted">Send customer update</text>
+  <text x="994" y="432" class="muted">Ticket DRAFT-9328</text>
+
+  <rect x="732" y="462" width="220" height="94" class="card medium"/>
+  <text x="754" y="493" class="h3">Liam Brooks</text>
+  <text x="754" y="522" class="muted">Refresh dashboard</text>
+  <text x="754" y="544" class="muted">Ticket DRAFT-3826</text>
+
+  <rect x="972" y="462" width="220" height="94" class="card high"/>
+  <text x="994" y="493" class="h3">Mia Rodriguez</text>
+  <text x="994" y="522" class="muted">Review risk list</text>
+  <text x="994" y="544" class="muted">Ticket DRAFT-0257</text>
+
+  <text x="732" y="598" class="h3">Agent trace</text>
+  <line x1="752" y1="626" x2="1168" y2="626" class="line"/>
+  <text x="752" y="654" class="muted">MCP connected -> summary -> extract -> enrich -> ticket -> email</text>
+</svg>

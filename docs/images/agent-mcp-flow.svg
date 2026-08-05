@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Office Agent MCP Assistant Flow</title>
+  <desc id="desc">Meeting notes move through five agents. Three agents call an MCP-style office tool server for employee, workload, calendar, ticket, and email tools.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f4f7f8; }
+      .card { fill: #ffffff; stroke: #d7dde2; stroke-width: 2; rx: 14; }
+      .agent { fill: #eaf5f2; stroke: #1f7a6b; stroke-width: 2; rx: 14; }
+      .mcp { fill: #f0f5fb; stroke: #2563a7; stroke-width: 2; rx: 14; }
+      .output { fill: #fff6ed; stroke: #b35c1e; stroke-width: 2; rx: 14; }
+      .title { font: 800 38px Arial, sans-serif; fill: #202124; }
+      .subtitle { font: 400 18px Arial, sans-serif; fill: #6d747c; }
+      .label { font: 800 21px Arial, sans-serif; fill: #202124; }
+      .body { font: 400 16px Arial, sans-serif; fill: #4d5660; }
+      .small { font: 700 14px Arial, sans-serif; fill: #2563a7; }
+      .arrow { stroke: #66737e; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .tool { fill: #ffffff; stroke: #c8d7e8; stroke-width: 1.5; rx: 9; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#66737e"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1280" height="720"/>
+  <text x="58" y="70" class="title">Office Agent MCP Assistant</text>
+  <text x="60" y="102" class="subtitle">Readable Python agents coordinate with an MCP-style tool server to turn meeting notes into office follow-up.</text>
+
+  <rect x="58" y="155" width="180" height="98" class="card"/>
+  <text x="82" y="194" class="label">Meeting Notes</text>
+  <text x="82" y="225" class="body">Messy office text</text>
+
+  <rect x="300" y="145" width="190" height="118" class="agent"/>
+  <text x="328" y="184" class="label">IntakeAgent</text>
+  <text x="328" y="216" class="body">Summarizes the</text>
+  <text x="328" y="239" class="body">business context</text>
+
+  <rect x="552" y="145" width="214" height="118" class="agent"/>
+  <text x="580" y="184" class="label">ExtractorAgent</text>
+  <text x="580" y="216" class="body">Finds owner, due</text>
+  <text x="580" y="239" class="body">date, and priority</text>
+
+  <rect x="828" y="145" width="214" height="118" class="agent"/>
+  <text x="856" y="184" class="label">OwnerAgent</text>
+  <text x="856" y="216" class="body">Adds profile and</text>
+  <text x="856" y="239" class="body">workload context</text>
+
+  <rect x="828" y="375" width="214" height="118" class="agent"/>
+  <text x="856" y="414" class="label">TicketAgent</text>
+  <text x="856" y="446" class="body">Creates draft tickets</text>
+  <text x="856" y="469" class="body">through a tool call</text>
+
+  <rect x="552" y="375" width="214" height="118" class="agent"/>
+  <text x="580" y="414" class="label">FollowUpAgent</text>
+  <text x="580" y="446" class="body">Finds meeting slots</text>
+  <text x="580" y="469" class="body">and drafts email</text>
+
+  <rect x="300" y="375" width="190" height="118" class="output"/>
+  <text x="330" y="414" class="label">UI Result</text>
+  <text x="330" y="446" class="body">Actions, tickets,</text>
+  <text x="330" y="469" class="body">email, agent trace</text>
+
+  <rect x="792" y="545" width="374" height="118" class="mcp"/>
+  <text x="824" y="582" class="label">MCP-Style Tool Server</text>
+  <text x="824" y="613" class="body">A separate process exposes office tools.</text>
+  <rect x="824" y="631" width="98" height="22" class="tool"/>
+  <text x="837" y="647" class="small">employees</text>
+  <rect x="934" y="631" width="98" height="22" class="tool"/>
+  <text x="950" y="647" class="small">workload</text>
+  <rect x="1044" y="631" width="82" height="22" class="tool"/>
+  <text x="1060" y="647" class="small">email</text>
+
+  <path class="arrow" d="M238 204 L300 204"/>
+  <path class="arrow" d="M490 204 L552 204"/>
+  <path class="arrow" d="M766 204 L828 204"/>
+  <path class="arrow" d="M935 263 L935 375"/>
+  <path class="arrow" d="M828 434 L766 434"/>
+  <path class="arrow" d="M552 434 L490 434"/>
+  <path class="arrow" d="M935 493 L935 545"/>
+  <path class="arrow" d="M935 375 L935 263"/>
+  <path class="arrow" d="M659 493 C690 575 760 604 792 604"/>
+  <path class="arrow" d="M935 263 C988 340 1032 435 979 545"/>
+</svg>

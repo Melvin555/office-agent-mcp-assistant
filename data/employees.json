@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Ava Chen",
+    "role": "Product Manager",
+    "team": "Product",
+    "manager": "Noah Patel",
+    "skills": ["prioritization", "roadmap", "stakeholder updates"]
+  },
+  {
+    "name": "Ben Carter",
+    "role": "Backend Engineer",
+    "team": "Engineering",
+    "manager": "Mia Rodriguez",
+    "skills": ["api", "automation", "integrations"]
+  },
+  {
+    "name": "Mia Rodriguez",
+    "role": "Engineering Manager",
+    "team": "Engineering",
+    "manager": "Noah Patel",
+    "skills": ["delivery planning", "risk management", "review"]
+  },
+  {
+    "name": "Noah Patel",
+    "role": "Director of Operations",
+    "team": "Operations",
+    "manager": "Executive Team",
+    "skills": ["budget", "process", "executive reporting"]
+  },
+  {
+    "name": "Sophia Kim",
+    "role": "Customer Success Lead",
+    "team": "Customer Success",
+    "manager": "Noah Patel",
+    "skills": ["customer communication", "renewals", "escalations"]
+  },
+  {
+    "name": "Liam Brooks",
+    "role": "Data Analyst",
+    "team": "Analytics",
+    "manager": "Noah Patel",
+    "skills": ["dashboarding", "forecasting", "sql"]
+  }
+]

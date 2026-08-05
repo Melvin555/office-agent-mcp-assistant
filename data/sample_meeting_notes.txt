@@ -1,0 +1,11 @@
+Customer onboarding sync
+
+The enterprise rollout is blocked because the customer import API still fails
+for large CSV files. Ben should investigate the import timeout and propose a fix
+by Friday. Sophia will tell the customer that we are preparing a patch and will
+send a status update tomorrow.
+
+Ava wants a short launch readiness checklist before the steering committee
+meeting next week. Liam should refresh the onboarding dashboard and include the
+latest activation trend. Mia will review the engineering risk list once Ben has
+the API details.

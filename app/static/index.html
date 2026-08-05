@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Office Agent MCP Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace">
+        <aside class="sidebar">
+          <div>
+            <p class="eyebrow">AI Office Workflow</p>
+            <h1>Meeting Action Tracker</h1>
+            <p class="lede">
+              Convert messy meeting notes into owners, tickets, workload-aware priorities,
+              calendar options, and a follow-up email draft.
+            </p>
+          </div>
+
+          <div class="agent-map">
+            <div class="agent-step active">
+              <span>1</span>
+              <p>Intake</p>
+            </div>
+            <div class="agent-step">
+              <span>2</span>
+              <p>Extract</p>
+            </div>
+            <div class="agent-step">
+              <span>3</span>
+              <p>MCP Tools</p>
+            </div>
+            <div class="agent-step">
+              <span>4</span>
+              <p>Draft</p>
+            </div>
+          </div>
+        </aside>
+
+        <section class="panel input-panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Input</p>
+              <h2>Meeting notes</h2>
+            </div>
+            <button id="sampleBtn" class="ghost-button" type="button">Load sample</button>
+          </div>
+          <textarea id="notesInput" spellcheck="true"></textarea>
+          <button id="runBtn" class="primary-button" type="button">Run agents</button>
+        </section>
+
+        <section class="panel output-panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Output</p>
+              <h2>Agent result</h2>
+            </div>
+            <span id="statusBadge" class="badge">Ready</span>
+          </div>
+
+          <div class="summary-card">
+            <p class="eyebrow">Summary</p>
+            <p id="summaryText">Run the agents to see the meeting summary.</p>
+          </div>
+
+          <div class="result-grid">
+            <section>
+              <h3>Action items</h3>
+              <div id="actionItems" class="stack empty-state">No action items yet.</div>
+            </section>
+            <section>
+              <h3>Draft email</h3>
+              <pre id="emailDraft" class="email-box">No email draft yet.</pre>
+            </section>
+          </div>
+
+          <section>
+            <h3>Agent trace</h3>
+            <ol id="agentLog" class="timeline"></ol>
+          </section>
+        </section>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

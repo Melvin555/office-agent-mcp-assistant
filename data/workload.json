@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Ava Chen",
+    "open_tasks": 4,
+    "capacity_note": "Can take one more planning item this week."
+  },
+  {
+    "name": "Ben Carter",
+    "open_tasks": 8,
+    "capacity_note": "Near capacity. Keep new work small or move deadline."
+  },
+  {
+    "name": "Mia Rodriguez",
+    "open_tasks": 5,
+    "capacity_note": "Good reviewer for engineering risks."
+  },
+  {
+    "name": "Sophia Kim",
+    "open_tasks": 3,
+    "capacity_note": "Available for customer-facing follow-up."
+  },
+  {
+    "name": "Liam Brooks",
+    "open_tasks": 2,
+    "capacity_note": "Available for analytics and reporting work."
+  }
+]

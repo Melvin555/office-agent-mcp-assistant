@@ -1,0 +1,18 @@
+[
+  {
+    "slot": "Tuesday 10:00-10:30",
+    "available_people": ["Ava Chen", "Sophia Kim", "Liam Brooks"]
+  },
+  {
+    "slot": "Wednesday 13:00-13:30",
+    "available_people": ["Ava Chen", "Ben Carter", "Mia Rodriguez", "Sophia Kim"]
+  },
+  {
+    "slot": "Thursday 09:30-10:00",
+    "available_people": ["Noah Patel", "Ava Chen", "Mia Rodriguez", "Liam Brooks"]
+  },
+  {
+    "slot": "Friday 15:00-15:30",
+    "available_people": ["Ben Carter", "Sophia Kim", "Liam Brooks", "Noah Patel"]
+  }
+]
